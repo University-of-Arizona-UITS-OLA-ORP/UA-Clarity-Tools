@@ -33,28 +33,33 @@ Use ClarityTools as a means of interfacing with Clarity and it's endpoints.
 
 * get_assays will find the assays within the current protocol.## Code Example
 
-python
+```python
 from ua_lims_tools import ua_lims_tools
 clarity_api = ua_lims_tools.ClarityApi()
 step_api = ua_lims_tools.StepTools()
+```
 
 ## Installation
 
-bash
+```bash
 pip install ua-lims-tools
+```
 
 ## Tests
 
 From the root of the repo run:
+```bash
 python -m unittest ua_clarity_tools.tests.test_ua_clarity_tools
+```
 
 ## How to Use
 
 Examples of syntax for each method
 
-python
+```python
 clarity_api = ua_lims_tools.ClarityApi()
 samples = clarity_api.get_samples(uris)
+```
 
 * get_samples gets the samples from the passed in uris.
 * Arguments: uris is a list of sample endpoints to get.
