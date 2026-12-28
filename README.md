@@ -66,4 +66,6 @@ samples = clarity_api.get_samples(uris)
 [raflopjr](https://github.com/raflopjr)
 [RyanJohannesBland](https://github.com/RyanJohannesBland)
 
-## LicenseMIT
+## License
+
+MIT; see [`LICENSE`](./LICENSE)
